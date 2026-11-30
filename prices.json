@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:30:25.084Z",
+ "updated": "2026-11-30T10:33:59.265Z",
  "prices": {
   "DE0001135275": {
    "nome": "Bund Gen37 Eur 4",
@@ -45,7 +45,7 @@
   },
   "IT0005547390": {
    "nome": "Btp Valore Gn27 Eur",
-   "prezzo": "100,41",
+   "prezzo": "100,411",
    "variazione": "-0,00%",
    "ok": true
   },
