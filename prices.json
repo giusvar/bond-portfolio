@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:50:37.417Z",
+ "updated": "2026-12-03T13:43:33.456Z",
  "prices": {
   "DE0001135275": {
    "nome": "Bund Gen37 Eur 4",
@@ -9,14 +9,14 @@
   },
   "XS2647979181": {
    "nome": "Eib Tf 3% Lg33 Eur",
-   "prezzo": "97,47",
-   "variazione": "+0,00%",
+   "prezzo": "97,70",
+   "variazione": "+0,24%",
    "ok": true
   },
   "FR001400QMF9": {
    "nome": "Oat Fx 3% Nov34 Eur",
-   "prezzo": "90,80",
-   "variazione": "-0,13%",
+   "prezzo": "90,88",
+   "variazione": "-0,04%",
    "ok": true
   },
   "ES0000012P33": {
@@ -27,44 +27,44 @@
   },
   "IT0005442089": {
    "nome": "Btp Futura Ap37 Eur",
-   "prezzo": "76,85",
-   "variazione": "+0,12%",
+   "prezzo": "76,99",
+   "variazione": "+0,30%",
    "ok": true
   },
   "IT0005491250": {
    "nome": "Cct-Eu Tv Eur6m+0,75% Ot30 Eur",
-   "prezzo": "101,10",
-   "variazione": "+0,04%",
+   "prezzo": "100,95",
+   "variazione": "-0,11%",
    "ok": true
   },
   "IT0005518128": {
    "nome": "Btp Tf 4,40% Mg33 Eur",
-   "prezzo": "102,78",
-   "variazione": "+0,04%",
+   "prezzo": "102,92",
+   "variazione": "+0,18%",
    "ok": true
   },
   "IT0005547390": {
    "nome": "Btp Valore Gn27 Eur",
-   "prezzo": "100,395",
+   "prezzo": "100,393",
    "variazione": "-0,02%",
    "ok": true
   },
   "IT0005583478": {
    "nome": "Btp Valore Sc Mz30 Eur",
-   "prezzo": "100,61",
-   "variazione": "-0,05%",
+   "prezzo": "100,69",
+   "variazione": "+0,03%",
    "ok": true
   },
   "IT0005594483": {
    "nome": "Btp Valore Sc Mg30 Eur",
-   "prezzo": "100,25",
-   "variazione": "-0,01%",
+   "prezzo": "100,31",
+   "variazione": "+0,05%",
    "ok": true
   },
   "LU1681047236": {
    "nome": "Amundi Core Euro Stoxx 50 Ucits Etf Eur Acc",
-   "prezzo": "167,70",
-   "variazione": "-0,01%",
+   "prezzo": "167,34",
+   "variazione": "-0,23%",
    "ok": true
   },
   "IT0000380706": {
@@ -93,26 +93,26 @@
   },
   "IT0005218380": {
    "nome": "Banco Bpm",
-   "prezzo": "13,80",
-   "variazione": "-1,29%",
+   "prezzo": "13,60",
+   "variazione": "-2,72%",
    "ok": true
   },
   "IT0005696338": {
    "nome": "Btp Valore Sc Mar32 Eur",
-   "prezzo": "96,83",
-   "variazione": "+0,04%",
+   "prezzo": "96,82",
+   "variazione": "+0,03%",
    "ok": true
   },
   "IT0005684888": {
    "nome": "Bot Zc Dec26 A Eur",
-   "prezzo": "99,948",
+   "prezzo": "99,949",
    "variazione": "+0,02%",
    "ok": true
   },
   "IT0005713539": {
    "nome": "Btp Italia Si' Jun31 Eur",
-   "prezzo": "99,95",
-   "variazione": "+0,03%",
+   "prezzo": "99,83",
+   "variazione": "-0,09%",
    "ok": true
   }
  }
