@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:17:10.950Z",
+ "updated": "2026-12-08T09:47:43.391Z",
  "prices": {
   "DE0001135275": {
    "nome": "Bund Gen37 Eur 4",
@@ -15,8 +15,8 @@
   },
   "FR001400QMF9": {
    "nome": "Oat Fx 3% Nov34 Eur",
-   "prezzo": "91,61",
-   "variazione": "+0,00%",
+   "prezzo": "91,63",
+   "variazione": "+0,02%",
    "ok": true
   },
   "ES0000012P33": {
@@ -27,8 +27,8 @@
   },
   "IT0005442089": {
    "nome": "Btp Futura Ap37 Eur",
-   "prezzo": "77,58",
-   "variazione": "+0,13%",
+   "prezzo": "77,48",
+   "variazione": "+0,00%",
    "ok": true
   },
   "IT0005491250": {
@@ -39,20 +39,20 @@
   },
   "IT0005518128": {
    "nome": "Btp Tf 4,40% Mg33 Eur",
-   "prezzo": "103,2",
-   "variazione": "+0,00%",
+   "prezzo": "103,26",
+   "variazione": "+0,06%",
    "ok": true
   },
   "IT0005547390": {
    "nome": "Btp Valore Gn27 Eur",
-   "prezzo": "100,49",
-   "variazione": "+0,06%",
+   "prezzo": "100,43",
+   "variazione": "-0,00%",
    "ok": true
   },
   "IT0005583478": {
    "nome": "Btp Valore Sc Mz30 Eur",
-   "prezzo": "100,88",
-   "variazione": "-0,01%",
+   "prezzo": "100,86",
+   "variazione": "-0,03%",
    "ok": true
   },
   "IT0005594483": {
@@ -63,8 +63,8 @@
   },
   "LU1681047236": {
    "nome": "Amundi Core Euro Stoxx 50 Ucits Etf Eur Acc",
-   "prezzo": "168,16",
-   "variazione": "+0,63%",
+   "prezzo": "168,30",
+   "variazione": "+0,72%",
    "ok": true
   },
   "IT0000380706": {
@@ -93,14 +93,14 @@
   },
   "IT0005218380": {
    "nome": "Banco Bpm",
-   "prezzo": "13,82",
-   "variazione": "+0,95%",
+   "prezzo": "13,865",
+   "variazione": "+1,28%",
    "ok": true
   },
   "IT0005696338": {
    "nome": "Btp Valore Sc Mar32 Eur",
-   "prezzo": "97,10",
-   "variazione": "+0,06%",
+   "prezzo": "97,04",
+   "variazione": "+0,00%",
    "ok": true
   },
   "IT0005684888": {
@@ -111,8 +111,8 @@
   },
   "IT0005713539": {
    "nome": "Btp Italia Si' Jun31 Eur",
-   "prezzo": "100,00",
-   "variazione": "+0,00%",
+   "prezzo": "100,05",
+   "variazione": "+0,05%",
    "ok": true
   }
  }
