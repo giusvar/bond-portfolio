@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:43:35.096Z",
+ "updated": "2026-12-10T23:52:48.057Z",
  "prices": {
   "DE0001135275": {
    "nome": "Bund Gen37 Eur 4",
@@ -21,7 +21,7 @@
   },
   "ES0000012P33": {
    "nome": "Obligaciones Fx 3.2% Oct35 Eur",
-   "prezzo": "96,75",
+   "prezzo": "96,97",
    "variazione": "+0,00%",
    "ok": true
   },
@@ -81,14 +81,14 @@
   },
   "IT0004097405": {
    "nome": "Etica Azionario R",
-   "prezzo": "18,341",
-   "variazione": "-1,15%",
+   "prezzo": "18,382",
+   "variazione": "+0,22%",
    "ok": true
   },
   "IT0005379083": {
    "nome": "Anima Azionario Globale Ex Emu A",
-   "prezzo": "10,255",
-   "variazione": "-1,18%",
+   "prezzo": "10,267",
+   "variazione": "+0,12%",
    "ok": true
   },
   "IT0005218380": {
