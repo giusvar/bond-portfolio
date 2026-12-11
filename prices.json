@@ -1,82 +1,82 @@
 {
- "updated": "2026-12-10T23:52:48.057Z",
+ "updated": "2026-12-11T09:51:16.899Z",
  "prices": {
   "DE0001135275": {
    "nome": "Bund Gen37 Eur 4",
-   "prezzo": "107,08",
-   "variazione": "+0,23%",
+   "prezzo": "107,31",
+   "variazione": "+0,17%",
    "ok": true
   },
   "XS2647979181": {
    "nome": "Eib Tf 3% Lg33 Eur",
-   "prezzo": "98,00",
-   "variazione": "-0,02%",
+   "prezzo": "98,57",
+   "variazione": "+0,39%",
    "ok": true
   },
   "FR001400QMF9": {
    "nome": "Oat Fx 3% Nov34 Eur",
-   "prezzo": "91,81",
-   "variazione": "+0,34%",
+   "prezzo": "91,67",
+   "variazione": "+0,00%",
    "ok": true
   },
   "ES0000012P33": {
    "nome": "Obligaciones Fx 3.2% Oct35 Eur",
-   "prezzo": "96,97",
-   "variazione": "+0,00%",
+   "prezzo": "97,16",
+   "variazione": "+0,20%",
    "ok": true
   },
   "IT0005442089": {
    "nome": "Btp Futura Ap37 Eur",
-   "prezzo": "77,92",
-   "variazione": "+0,19%",
+   "prezzo": "77,95",
+   "variazione": "+0,04%",
    "ok": true
   },
   "IT0005491250": {
    "nome": "Cct-Eu Tv Eur6m+0,75% Ot30 Eur",
-   "prezzo": "101,11",
-   "variazione": "-0,02%",
+   "prezzo": "101,05",
+   "variazione": "-0,06%",
    "ok": true
   },
   "IT0005518128": {
    "nome": "Btp Tf 4,40% Mg33 Eur",
-   "prezzo": "103,58",
-   "variazione": "+0,14%",
+   "prezzo": "103,62",
+   "variazione": "+0,04%",
    "ok": true
   },
   "IT0005547390": {
    "nome": "Btp Valore Gn27 Eur",
-   "prezzo": "100,418",
-   "variazione": "-0,01%",
+   "prezzo": "100,42",
+   "variazione": "+0,00%",
    "ok": true
   },
   "IT0005583478": {
    "nome": "Btp Valore Sc Mz30 Eur",
-   "prezzo": "100,93",
-   "variazione": "-0,01%",
+   "prezzo": "101,05",
+   "variazione": "+0,12%",
    "ok": true
   },
   "IT0005594483": {
    "nome": "Btp Valore Sc Mg30 Eur",
-   "prezzo": "100,56",
-   "variazione": "-0,04%",
+   "prezzo": "100,62",
+   "variazione": "+0,06%",
    "ok": true
   },
   "LU1681047236": {
    "nome": "Amundi Core Euro Stoxx 50 Ucits Etf Eur Acc",
-   "prezzo": "165,04",
-   "variazione": "-1,47%",
+   "prezzo": "160,82",
+   "variazione": "-2,56%",
    "ok": true
   },
   "IT0000380706": {
    "nome": "Anima Visconteo A",
-   "prezzo": "54,977",
-   "variazione": "-0,05%",
+   "prezzo": "55,084",
+   "variazione": "+0,19%",
    "ok": true
   },
   "IT0003409213": {
    "nome": "Etica Bilanciato R",
-   "prezzo": "16,998",
-   "variazione": "-0,75%",
+   "prezzo": "17,034",
+   "variazione": "+0,21%",
    "ok": true
   },
   "IT0004097405": {
@@ -93,14 +93,14 @@
   },
   "IT0005218380": {
    "nome": "Banco Bpm",
-   "prezzo": "13,655",
-   "variazione": "-1,55%",
+   "prezzo": "13,235",
+   "variazione": "-3,08%",
    "ok": true
   },
   "IT0005696338": {
    "nome": "Btp Valore Sc Mar32 Eur",
-   "prezzo": "97,22",
-   "variazione": "-0,02%",
+   "prezzo": "97,33",
+   "variazione": "+0,09%",
    "ok": true
   },
   "IT0005684888": {
@@ -111,8 +111,8 @@
   },
   "IT0005713539": {
    "nome": "Btp Italia Si' Jun31 Eur",
-   "prezzo": "99,88",
-   "variazione": "-0,06%",
+   "prezzo": "99,83",
+   "variazione": "-0,05%",
    "ok": true
   }
  }
