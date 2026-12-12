@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:43:41.461Z",
+ "updated": "2026-12-12T00:18:35.747Z",
  "prices": {
   "DE0001135275": {
    "nome": "Bund Gen37 Eur 4",
@@ -69,8 +69,8 @@
   },
   "IT0000380706": {
    "nome": "Anima Visconteo A",
-   "prezzo": "55,084",
-   "variazione": "+0,19%",
+   "prezzo": "54,94",
+   "variazione": "-0,26%",
    "ok": true
   },
   "IT0003409213": {
@@ -81,14 +81,14 @@
   },
   "IT0004097405": {
    "nome": "Etica Azionario R",
-   "prezzo": "18,382",
-   "variazione": "+0,22%",
+   "prezzo": "18,089",
+   "variazione": "-1,59%",
    "ok": true
   },
   "IT0005379083": {
    "nome": "Anima Azionario Globale Ex Emu A",
-   "prezzo": "10,267",
-   "variazione": "+0,12%",
+   "prezzo": "10,07",
+   "variazione": "-1,92%",
    "ok": true
   },
   "IT0005218380": {
