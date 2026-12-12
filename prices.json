@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:18:35.747Z",
+ "updated": "2026-12-12T10:16:58.239Z",
  "prices": {
   "DE0001135275": {
    "nome": "Bund Gen37 Eur 4",
@@ -75,8 +75,8 @@
   },
   "IT0003409213": {
    "nome": "Etica Bilanciato R",
-   "prezzo": "17,034",
-   "variazione": "+0,21%",
+   "prezzo": "16,855",
+   "variazione": "-1,05%",
    "ok": true
   },
   "IT0004097405": {
