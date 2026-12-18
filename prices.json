@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T13:25:08.243Z",
+ "updated": "2026-12-18T13:43:11.058Z",
  "prices": {
   "DE0001135275": {
    "nome": "Bund Gen37 Eur 4",
-   "prezzo": "106,96",
-   "variazione": "+0,18%",
+   "prezzo": "106,79",
+   "variazione": "+0,02%",
    "ok": true
   },
   "XS2647979181": {
@@ -45,20 +45,20 @@
   },
   "IT0005547390": {
    "nome": "Btp Valore Gn27 Eur",
-   "prezzo": "100,37",
-   "variazione": "+0,01%",
+   "prezzo": "100,351",
+   "variazione": "-0,01%",
    "ok": true
   },
   "IT0005583478": {
    "nome": "Btp Valore Sc Mz30 Eur",
-   "prezzo": "101,06",
-   "variazione": "+0,09%",
+   "prezzo": "101,04",
+   "variazione": "+0,07%",
    "ok": true
   },
   "IT0005594483": {
    "nome": "Btp Valore Sc Mg30 Eur",
-   "prezzo": "100,56",
-   "variazione": "+0,00%",
+   "prezzo": "100,57",
+   "variazione": "+0,01%",
    "ok": true
   },
   "LU1681047236": {
@@ -93,20 +93,20 @@
   },
   "IT0005218380": {
    "nome": "Banco Bpm",
-   "prezzo": "13,765",
-   "variazione": "+1,96%",
+   "prezzo": "13,735",
+   "variazione": "+1,74%",
    "ok": true
   },
   "IT0005696338": {
    "nome": "Btp Valore Sc Mar32 Eur",
-   "prezzo": "97,25",
-   "variazione": "+0,08%",
+   "prezzo": "97,21",
+   "variazione": "+0,04%",
    "ok": true
   },
   "IT0005713539": {
    "nome": "Btp Italia Si' Jun31 Eur",
-   "prezzo": "99,51",
-   "variazione": "+0,21%",
+   "prezzo": "99,52",
+   "variazione": "+0,22%",
    "ok": true
   }
  }
