@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:55:06.817Z",
+ "updated": "2026-12-21T23:18:13.257Z",
  "prices": {
   "DE0001135275": {
    "nome": "Bund Gen37 Eur 4",
@@ -21,7 +21,7 @@
   },
   "ES0000012P33": {
    "nome": "Obligaciones Fx 3.2% Oct35 Eur",
-   "prezzo": "96,79",
+   "prezzo": "96,62",
    "variazione": "+0,00%",
    "ok": true
   },
