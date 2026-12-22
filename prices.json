@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:28:01.997Z",
+ "updated": "2026-12-22T20:36:41.089Z",
  "prices": {
   "DE0001135275": {
    "nome": "Bund Gen37 Eur 4",
@@ -33,8 +33,8 @@
   },
   "IT0005491250": {
    "nome": "Cct-Eu Tv Eur6m+0,75% Ot30 Eur",
-   "prezzo": "101,01",
-   "variazione": "-0,13%",
+   "prezzo": "101,03",
+   "variazione": "-0,11%",
    "ok": true
   },
   "IT0005518128": {
@@ -57,14 +57,14 @@
   },
   "IT0005594483": {
    "nome": "Btp Valore Sc Mg30 Eur",
-   "prezzo": "100,37",
-   "variazione": "-0,05%",
+   "prezzo": "100,29",
+   "variazione": "-0,13%",
    "ok": true
   },
   "LU1681047236": {
    "nome": "Amundi Core Euro Stoxx 50 Ucits Etf Eur Acc",
-   "prezzo": "166,88",
-   "variazione": "+0,42%",
+   "prezzo": "166,48",
+   "variazione": "+0,18%",
    "ok": true
   },
   "IT0000380706": {
@@ -93,8 +93,8 @@
   },
   "IT0005218380": {
    "nome": "Banco Bpm",
-   "prezzo": "14,405",
-   "variazione": "+3,60%",
+   "prezzo": "14,34",
+   "variazione": "+3,13%",
    "ok": true
   },
   "IT0005696338": {
