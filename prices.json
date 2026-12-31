@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:38:31.063Z",
+ "updated": "2026-12-31T08:13:39.960Z",
  "prices": {
   "DE0001135275": {
    "nome": "Bund Gen37 Eur 4",
@@ -63,8 +63,8 @@
   },
   "LU1681047236": {
    "nome": "Amundi Core Euro Stoxx 50 Ucits Etf Eur Acc",
-   "prezzo": "170,54",
-   "variazione": "+0,40%",
+   "prezzo": "170,54-30/12/2617.55.00",
+   "variazione": "+0,00%",
    "ok": true
   },
   "IT0000380706": {
